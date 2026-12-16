@@ -1,0 +1,18 @@
+[package]
+name = "ara163"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 163 Organização Pessoal — tarefas, arquivos e tempo sob controle, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara163"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara163"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
